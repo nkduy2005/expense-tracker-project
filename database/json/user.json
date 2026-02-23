@@ -1,0 +1,12 @@
+[
+    {
+        "email":"abc@gmail.com",
+        "password":"abc@123456",
+        "name":"Test"
+    },
+    {
+         "email":"nva@gmail.com",
+        "password":"nva@123456",
+        "name":"Nguyễn Văn A"
+    }
+]
